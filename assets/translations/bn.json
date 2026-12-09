@@ -1,0 +1,62 @@
+{
+  "app_title": "নোটিশ ১০১",
+  "notices": {
+    "title": "নোটিশ",
+    "mark_all_read": "সব পড়া হয়েছে",
+    "unread_count": "{}টি অপঠিত"
+  },
+  "filter": {
+    "all": "সব",
+    "unread": "অপঠিত",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "notice": {
+    "new": "নতুন",
+    "unread_semantics": "অপঠিত নোটিশ",
+    "read_semantics": "পঠিত নোটিশ",
+    "attachment": "সংযুক্তি",
+    "link_copied": "লিংক কপি হয়েছে"
+  },
+  "state": {
+    "loading": "নোটিশ লোড হচ্ছে",
+    "empty_title": "এখনো কোনো নোটিশ নেই",
+    "empty_subtitle": "আপনার স্কুলের নতুন নোটিশ এখানে দেখা যাবে",
+    "caught_up_title": "সব নোটিশ পড়া হয়ে গেছে",
+    "caught_up_subtitle": "এই মুহূর্তে কোনো অপঠিত নোটিশ নেই",
+    "category_empty_title": "এখানে এখনো কিছু নেই",
+    "category_empty_subtitle": "এই বিভাগের নোটিশ এখানে দেখা যাবে",
+    "error_title": "নোটিশ লোড করা যায়নি",
+    "error_subtitle": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "feedback": {
+    "mark_read_failed": "পড়া হয়েছে হিসেবে চিহ্নিত করা যায়নি",
+    "mark_unread_failed": "অপঠিত হিসেবে চিহ্নিত করা যায়নি",
+    "mark_all_failed": "সব নোটিশ পড়া হয়েছে হিসেবে চিহ্নিত করা যায়নি",
+    "refresh_failed": "নোটিশ রিফ্রেশ করা যায়নি",
+    "marked_read": "পড়া হয়েছে হিসেবে চিহ্নিত",
+    "marked_unread": "অপঠিত হিসেবে চিহ্নিত",
+    "undo": "ফিরিয়ে নিন",
+    "retry": "আবার চেষ্টা"
+  },
+  "swipe": {
+    "mark_read": "পড়া হয়েছে",
+    "mark_unread": "অপঠিত"
+  },
+  "time": {
+    "just_now": "এইমাত্র",
+    "minutes_ago": "{} মিনিট আগে",
+    "hours_ago": "{} ঘণ্টা আগে",
+    "yesterday": "গতকাল"
+  },
+  "language": {
+    "switch": "Switch to English"
+  },
+  "debug": {
+    "fail_next_load": "পরের লোড ব্যর্থ হবে",
+    "fail_next_save": "পরের সেভ ব্যর্থ হবে",
+    "save_armed": "পরের সেভ একবার ব্যর্থ হবে"
+  }
+}

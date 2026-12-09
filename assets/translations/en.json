@@ -1,0 +1,62 @@
+{
+  "app_title": "Notice 101",
+  "notices": {
+    "title": "Notices",
+    "mark_all_read": "Mark all read",
+    "unread_count": "{} unread"
+  },
+  "filter": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "notice": {
+    "new": "New",
+    "unread_semantics": "Unread notice",
+    "read_semantics": "Read notice",
+    "attachment": "Attachment",
+    "link_copied": "Link copied"
+  },
+  "state": {
+    "loading": "Loading notices",
+    "empty_title": "No notices yet",
+    "empty_subtitle": "New notices from your school show up here",
+    "caught_up_title": "You're all caught up",
+    "caught_up_subtitle": "There are no unread notices right now",
+    "category_empty_title": "Nothing here yet",
+    "category_empty_subtitle": "Notices in this category show up here",
+    "error_title": "Couldn't load notices",
+    "error_subtitle": "Check your connection and try again.",
+    "retry": "Retry"
+  },
+  "feedback": {
+    "mark_read_failed": "Couldn't mark as read",
+    "mark_unread_failed": "Couldn't mark as unread",
+    "mark_all_failed": "Couldn't mark all as read",
+    "refresh_failed": "Couldn't refresh notices",
+    "marked_read": "Marked as read",
+    "marked_unread": "Marked as unread",
+    "undo": "Undo",
+    "retry": "Retry"
+  },
+  "swipe": {
+    "mark_read": "Mark read",
+    "mark_unread": "Mark unread"
+  },
+  "time": {
+    "just_now": "Just now",
+    "minutes_ago": "{} min ago",
+    "hours_ago": "{} h ago",
+    "yesterday": "Yesterday"
+  },
+  "language": {
+    "switch": "বাংলায় দেখুন"
+  },
+  "debug": {
+    "fail_next_load": "Fail next load",
+    "fail_next_save": "Fail next save",
+    "save_armed": "The next save will fail once"
+  }
+}
