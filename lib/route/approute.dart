@@ -1,12 +1,20 @@
-import 'package:get/get_navigation/src/routes/get_route.dart';
-import 'package:ten_minute_school_task/features/notice/view/notice_view.dart';
+import 'package:go_router/go_router.dart';
 
-class Approute {
-  static const String noticeScreen = '/noticeScreen';
+import '../features/notice/presentation/screens/notice_view.dart';
 
-  static String getNoticeScreen() => noticeScreen;
+class AppRoute {
+  const AppRoute._();
 
-  static final List<GetPage> routes = [
-    GetPage(name: noticeScreen, page: () => NoticeView()),
-  ]; 
+  static const String noticeScreen = '/';
+
+  static final GoRouter router = GoRouter(
+    initialLocation: noticeScreen,
+    routes: [
+      GoRoute(
+        path: noticeScreen,
+        name: 'notices',
+        builder: (context, state) => const NoticeView(),
+      ),
+    ],
+  );
 }
