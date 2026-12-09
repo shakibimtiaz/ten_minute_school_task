@@ -1,0 +1,140 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "days_ago": 0,
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "days_ago": 5,
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "days_ago": 0,
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "days_ago": 2,
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "days_ago": 1,
+      "is_read": true
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত",
+      "body_en": "The half-yearly exam routine is out. Check the date for every subject.",
+      "body_bn": "অর্ধবার্ষিক পরীক্ষার রুটিন প্রকাশিত হয়েছে। প্রতিটি বিষয়ের তারিখ দেখে নিন।",
+      "published_at": "08:15:00",
+      "days_ago": 0,
+      "is_read": false,
+      "link": "https://example.com/exam-routine.pdf"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
+      "body_en": "A new Physics live class is added for Thursday at 7 PM.",
+      "body_bn": "বৃহস্পতিবার সন্ধ্যা ৭টায় পদার্থবিজ্ঞানের নতুন লাইভ ক্লাস যুক্ত হয়েছে।",
+      "published_at": "20:10:00",
+      "days_ago": 1,
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি পরিশোধের অনুস্মারক",
+      "body_en": "Please pay this month's course fee by the 10th.",
+      "body_bn": "অনুগ্রহ করে ১০ তারিখের মধ্যে এই মাসের কোর্স ফি পরিশোধ করুন।",
+      "published_at": "10:00:00",
+      "days_ago": 6,
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Model test results",
+      "title_bn": "মডেল টেস্টের ফলাফল",
+      "body_en": "Results of Model Test 1 are now available in your profile.",
+      "body_bn": "মডেল টেস্ট ১-এর ফলাফল এখন আপনার প্রোফাইলে পাওয়া যাচ্ছে।",
+      "published_at": "14:20:00",
+      "days_ago": 2,
+      "is_read": false,
+      "link": "https://example.com/results"
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Homework uploaded",
+      "title_bn": "হোমওয়ার্ক আপলোড করা হয়েছে",
+      "body_en": "Chemistry homework for chapter 3 is uploaded. Submit it by Sunday.",
+      "body_bn": "রসায়ন তৃতীয় অধ্যায়ের হোমওয়ার্ক আপলোড করা হয়েছে। রবিবারের মধ্যে জমা দিন।",
+      "published_at": "18:45:00",
+      "days_ago": 3,
+      "is_read": true,
+      "link": "https://example.com/homework-ch3.pdf"
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Study tips webinar",
+      "title_bn": "পড়াশোনার টিপস নিয়ে ওয়েবিনার",
+      "body_en": "Join a free webinar on smart study habits this Friday at 8 PM.",
+      "body_bn": "এই শুক্রবার রাত ৮টায় স্মার্ট পড়াশোনার অভ্যাস নিয়ে ফ্রি ওয়েবিনারে যোগ দিন।",
+      "published_at": "12:30:00",
+      "days_ago": 1,
+      "is_read": false,
+      "link": "https://example.com/webinar"
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Exam centre changed",
+      "title_bn": "পরীক্ষা কেন্দ্র পরিবর্তন",
+      "body_en": "Your Model Test 3 centre has moved to the Dhanmondi branch.",
+      "body_bn": "আপনার মডেল টেস্ট ৩-এর কেন্দ্র ধানমন্ডি শাখায় সরানো হয়েছে।",
+      "published_at": "09:00:00",
+      "days_ago": 7,
+      "is_read": true
+    }
+  ]
+}
